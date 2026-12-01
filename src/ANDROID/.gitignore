@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------
+# Android / Gradle (proiektuaren erroa)
+# app/build app/.gitignore fitxategian baztertzen da.
+# ---------------------------------------------------------------
+
+*.iml
+.gradle
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Android Studio-ren ezarpen pertsonalak (osorik)
+.idea/
+
+# Automatikoki sortutakoak eta eraikitzeko emaitzak
+.kotlin/
+gradle-daemon-jvm.properties
+*.apk
+*.aab
+
+# Sinadura-gakoak: INOIZ ez partekatu
+*.jks
+*.keystore

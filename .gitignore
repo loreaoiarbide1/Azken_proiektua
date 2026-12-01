@@ -1,0 +1,11 @@
+# ---------------------------------------------------------------
+# Orokorra: sistema eragileak eta editoreak
+# Proiektu bakoitzeko arauak bere karpetako .gitignore-etan daude:
+#   - src/WPF/Ostalaritza_aplikazioa/.gitignore
+#   - src/ANDROID/.gitignore  (eta app/.gitignore)
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~

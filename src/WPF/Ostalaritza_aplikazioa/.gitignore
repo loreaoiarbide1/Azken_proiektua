@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------
+# WPF / Visual Studio
+# Eraikitzean sortzen diren fitxategiak ez dira partekatu behar;
+# iturburua (cs/xaml), .sln eta .csproj bai partekatzen dira.
+# ---------------------------------------------------------------
+
+[Bb]in/
+[Oo]bj/
+
+# Visual Studioren cache-a eta makina bakoitzean desberdinak diren ezarpenak
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet, probak eta argitaratzean sortutako fitxategiak
+*.nupkg
+packages/
+TestResults/
+PublishScripts/
+*.psess
+*.vsp
+*.vspx
