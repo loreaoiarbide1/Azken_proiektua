@@ -1,0 +1,124 @@
+﻿<Window
+    x:Class="Ostalaritza_aplikazioa.Leihoak.SaioaHasi"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Hostalaritza CRM"
+    Width="1000"
+    Height="650"
+    MinWidth="850"
+    MinHeight="550"
+    Background="#F5F6FA"
+    ResizeMode="CanResize"
+    WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.1*" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+
+        <!--  Ezkerreko panela  -->
+        <Grid Grid.Column="0" Background="#7566D9">
+            <StackPanel
+                Margin="40"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+                <TextBlock
+                    HorizontalAlignment="Center"
+                    FontSize="36"
+                    FontWeight="Bold"
+                    Foreground="White"
+                    Text="Hostalaritza CRM" />
+
+                <TextBlock
+                    MaxWidth="350"
+                    Margin="0,20,0,0"
+                    FontSize="17"
+                    Foreground="#E8E4FF"
+                    Text="Zure ostalaritza negozioaren kudeaketa errazagoa"
+                    TextAlignment="Center"
+                    TextWrapping="Wrap" />
+            </StackPanel>
+        </Grid>
+
+        <!--  Eskuineko panela  -->
+        <Grid Grid.Column="1" Background="#F5F6FA">
+            <Border
+                Width="350"
+                Padding="40"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Background="White"
+                CornerRadius="15">
+
+                <StackPanel>
+
+                    <TextBlock
+                        HorizontalAlignment="Center"
+                        FontSize="28"
+                        FontWeight="Bold"
+                        Foreground="#292D3E"
+                        Text="Ongi etorri!" />
+
+                    <TextBlock
+                        Margin="0,10,0,30"
+                        HorizontalAlignment="Center"
+                        FontSize="13"
+                        Foreground="#777777"
+                        Text="Hasi saioa zure kontuan sartzeko" />
+
+                    <TextBlock
+                        Margin="0,0,0,8"
+                        FontWeight="SemiBold"
+                        Foreground="#292D3E"
+                        Text="Posta elektronikoa" />
+
+                    <TextBox
+                        Height="40"
+                        Padding="10"
+                        Background="#FFFFFF"
+                        BorderBrush="#DDDEE5"
+                        BorderThickness="1"
+                        FontSize="14" />
+
+                    <TextBlock
+                        Margin="0,20,0,8"
+                        FontWeight="SemiBold"
+                        Foreground="#292D3E"
+                        Text="Pasahitza" />
+
+                    <PasswordBox
+                        Height="40"
+                        Padding="10"
+                        Background="#FFFFFF"
+                        BorderBrush="#DDDEE5"
+                        BorderThickness="1"
+                        FontSize="14" />
+
+                    <Button
+                        Height="43"
+                        Margin="0,30,0,15"
+                        Background="#7566D9"
+                        BorderThickness="0"
+                        Content="Saioa hasi"
+                        Cursor="Hand"
+                        FontSize="15"
+                        FontWeight="SemiBold"
+                        Foreground="White" />
+
+                    <TextBlock
+                        FontSize="13"
+                        Foreground="#777777"
+                        TextAlignment="Center">
+                        Ez duzu konturik?<Run
+                            FontWeight="SemiBold"
+                            Foreground="#7566D9"
+                            Text="Erregistratu" />
+                    </TextBlock>
+
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
