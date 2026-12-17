@@ -1,0 +1,239 @@
+﻿<Page
+    x:Class="Ostalaritza_aplikazioa.Leihoak.Orriak.Salmentak"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Salmentak"
+    Background="#F4F1E9">
+
+    <Page.Resources>
+        <Style x:Key="CardStyle" TargetType="Border">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="20" />
+        </Style>
+    </Page.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="30,25,30,30">
+
+            <!--  GOIBURUA  -->
+            <TextBlock
+                FontSize="25"
+                FontWeight="Bold"
+                Foreground="#30332F"
+                Text="TPV / Salmentak" />
+
+            <TextBlock
+                Margin="0,5,0,25"
+                FontSize="13"
+                Foreground="#777C74"
+                Text="Salmentak eta transakzioak kudeatzeko atala" />
+
+            <!--  LABURPEN TXARTELAK  -->
+            <UniformGrid Margin="0,0,0,22" Columns="3">
+
+                <Border Margin="0,0,10,0" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Gaurko salmentak" />
+                        <TextBlock
+                            Margin="0,10,0,0"
+                            FontSize="23"
+                            FontWeight="Bold"
+                            Foreground="#344E41"
+                            Text="1.245,80 €" />
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="0,0,10,0" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Transakzioak" />
+                        <TextBlock
+                            Margin="0,10,0,0"
+                            FontSize="23"
+                            FontWeight="Bold"
+                            Foreground="#344E41"
+                            Text="38" />
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Batez besteko salmenta" />
+                        <TextBlock
+                            Margin="0,10,0,0"
+                            FontSize="23"
+                            FontWeight="Bold"
+                            Foreground="#344E41"
+                            Text="32,78 €" />
+                    </StackPanel>
+                </Border>
+
+            </UniformGrid>
+
+            <!--  SALMENTEN TAULA  -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+
+                    <TextBlock
+                        FontSize="17"
+                        FontWeight="Bold"
+                        Foreground="#30332F"
+                        Text="Azken salmentak" />
+
+                    <TextBlock
+                        Margin="0,5,0,20"
+                        FontSize="12"
+                        Foreground="#777C74"
+                        Text="Egindako azken transakzioen zerrenda" />
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            FontSize="10"
+                            FontWeight="SemiBold"
+                            Foreground="#92978F"
+                            Text="PRODUKTUA" />
+                        <TextBlock
+                            Grid.Column="1"
+                            FontSize="10"
+                            FontWeight="SemiBold"
+                            Foreground="#92978F"
+                            Text="LANGILEA" />
+                        <TextBlock
+                            Grid.Column="2"
+                            FontSize="10"
+                            FontWeight="SemiBold"
+                            Foreground="#92978F"
+                            Text="ORDUA" />
+                        <TextBlock
+                            Grid.Column="3"
+                            FontSize="10"
+                            FontWeight="SemiBold"
+                            Foreground="#92978F"
+                            Text="ZENBATEKOA" />
+                    </Grid>
+
+                    <Border Height="1" Background="#EEEEF2" />
+
+                    <Grid Margin="0,14">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#30332F"
+                            Text="Kafea eta tostada" />
+                        <TextBlock
+                            Grid.Column="1"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Ane" />
+                        <TextBlock
+                            Grid.Column="2"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="09:15" />
+                        <TextBlock
+                            Grid.Column="3"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Foreground="#30332F"
+                            Text="4,50 €" />
+                    </Grid>
+
+                    <Border Height="1" Background="#EEEEF2" />
+
+                    <Grid Margin="0,14">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#30332F"
+                            Text="Eguneko menua" />
+                        <TextBlock
+                            Grid.Column="1"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Mikel" />
+                        <TextBlock
+                            Grid.Column="2"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="12:30" />
+                        <TextBlock
+                            Grid.Column="3"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Foreground="#30332F"
+                            Text="15,00 €" />
+                    </Grid>
+
+                    <Border Height="1" Background="#EEEEF2" />
+
+                    <Grid Margin="0,14">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock
+                            FontSize="12"
+                            Foreground="#30332F"
+                            Text="Hanburgesa" />
+                        <TextBlock
+                            Grid.Column="1"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="Ane" />
+                        <TextBlock
+                            Grid.Column="2"
+                            FontSize="12"
+                            Foreground="#777C74"
+                            Text="13:05" />
+                        <TextBlock
+                            Grid.Column="3"
+                            FontSize="12"
+                            FontWeight="SemiBold"
+                            Foreground="#30332F"
+                            Text="12,50 €" />
+                    </Grid>
+
+                </StackPanel>
+            </Border>
+
+            <TextBlock
+                Margin="0,22,0,0"
+                HorizontalAlignment="Center"
+                FontSize="10"
+                Foreground="#92978F"
+                Text="ALLO CRM  |  Salmenten kudeaketa" />
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>

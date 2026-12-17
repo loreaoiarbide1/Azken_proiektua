@@ -1,12 +1,167 @@
-﻿<Window x:Class="Ostalaritza_aplikazioa.MainWindow"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Ostalaritza_aplikazioa"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+﻿<Window
+    x:Class="Ostalaritza_aplikazioa.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="ALLO CRM - Hasiera"
+    Width="1200"
+    Height="800"
+    MinWidth="1000"
+    MinHeight="700"
+    Background="#F4F1E9"
+    WindowStartupLocation="CenterScreen">
 
+    <Window.Resources>
+
+        <!--  Menuaren botoien estiloa  -->
+        <Style x:Key="MenuButtonStyle" TargetType="Button">
+            <Setter Property="Height" Value="45" />
+            <Setter Property="Margin" Value="0,3" />
+            <Setter Property="Padding" Value="15,0" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#E5EBE5" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="Cursor" Value="Hand" />
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border
+                            x:Name="MenuBorder"
+                            Background="{TemplateBinding Background}"
+                            CornerRadius="7">
+
+                            <ContentPresenter
+                                Margin="{TemplateBinding Padding}"
+                                HorizontalAlignment="Left"
+                                VerticalAlignment="Center" />
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="MenuBorder" Property="Background" Value="#496452" />
+                                <Setter Property="Foreground" Value="White" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!--  Menuan hautatutako botoiaren estiloa  -->
+        <Style
+            x:Key="MenuSelectedStyle"
+            BasedOn="{StaticResource MenuButtonStyle}"
+            TargetType="Button">
+
+            <Setter Property="Background" Value="#718B72" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+
+        <!--  Informazio txartelen estiloa  -->
+        <Style x:Key="CardStyle" TargetType="Border">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="18" />
+        </Style>
+
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="235" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!--  EZKERREKO MENU LATERALA  -->
+        <Border Grid.Column="0" Background="#344E41">
+            <DockPanel LastChildFill="False">
+
+                <!--  Logoaren atala  -->
+                <StackPanel Margin="25,30,25,35" DockPanel.Dock="Top">
+
+                    <TextBlock
+                        FontSize="27"
+                        FontWeight="Bold"
+                        Foreground="White"
+                        Text="ALLO CRM" />
+
+                    <TextBlock
+                        Margin="0,6,0,0"
+                        FontSize="9"
+                        FontWeight="SemiBold"
+                        Foreground="#C9D8CA"
+                        Text="OSTALARITZA KUDEAKETA" />
+                </StackPanel>
+
+                <!--  Menuaren atala  -->
+                <StackPanel Margin="15,0">
+
+                    <TextBlock
+                        Margin="12,0,0,12"
+                        FontSize="10"
+                        FontWeight="SemiBold"
+                        Foreground="#C9D8CA"
+                        Text="MENU NAGUSIA" />
+
+                    <Button
+                        x:Name="HasieraButton"
+                        Click="HasieraButton_Click"
+                        Content="Hasiera"
+                        Style="{StaticResource MenuSelectedStyle}" />
+
+                    <Button
+                        x:Name="SalmentakButton"
+                        Click="SalmentakButton_Click"
+                        Content="TPV / Salmentak"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Button
+                        x:Name="BiltegiaButton"
+                        Click="BiltegiaButton_Click"
+                        Content="Biltegia"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Button
+                        x:Name="HornitzaileakButton"
+                        Click="HornitzaileakButton_Click"
+                        Content="Hornitzaileak"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Button
+                        x:Name="LangileakButton"
+                        Click="LangileakButton_Click"
+                        Content="Langileak"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Button
+                        x:Name="FakturazioaButton"
+                        Click="FakturazioaButton_Click"
+                        Content="Fakturazioa"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Button
+                        x:Name="EskaerakButton"
+                        Click="EskaerakButton_Click"
+                        Content="Eskaerak"
+                        Style="{StaticResource MenuButtonStyle}" />
+
+                    <Border
+                        Height="1"
+                        Margin="10,20,10,15"
+                        Background="#607769" />
+
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <!--  ESKUINEKO EDUKIA  -->
+        <Frame
+            x:Name="EdukiFrame"
+            Grid.Column="1"
+            Background="#F4F1E9"
+            NavigationUIVisibility="Hidden" />
     </Grid>
 </Window>
