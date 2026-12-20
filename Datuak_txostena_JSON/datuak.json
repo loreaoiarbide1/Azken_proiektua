@@ -1,0 +1,178 @@
+
+{
+  "salmentak": [
+    {
+      "id": 1,
+      "data": "2026-11-02",
+      "langilea_id": 1,
+      "produktua_id": 1,
+      "kantitatea": 2,
+      "unitateko_prezioa": 2.50,
+      "guztira": 5.00,
+      "ordainketa_metodoa": "Txartela"
+    },
+    {
+      "id": 2,
+      "data": "2026-11-02",
+      "langilea_id": 2,
+      "produktua_id": 2,
+      "kantitatea": 1,
+      "unitateko_prezioa": 8.50,
+      "guztira": 8.50,
+      "ordainketa_metodoa": "Eskudirua"
+    },
+    {
+      "id": 3,
+      "data": "2026-11-03",
+      "langilea_id": 1,
+      "produktua_id": 3,
+      "kantitatea": 3,
+      "unitateko_prezioa": 1.50,
+      "guztira": 4.50,
+      "ordainketa_metodoa": "Txartela"
+    },
+    {
+      "id": 4,
+      "data": "2026-11-04",
+      "langilea_id": 3,
+      "produktua_id": 4,
+      "kantitatea": 2,
+      "unitateko_prezioa": 3.00,
+      "guztira": 6.00,
+      "ordainketa_metodoa": "Eskudirua"
+    },
+    {
+      "id": 5,
+      "data": "2026-11-05",
+      "langilea_id": 2,
+      "produktua_id": 1,
+      "kantitatea": 4,
+      "unitateko_prezioa": 2.50,
+      "guztira": 10.00,
+      "ordainketa_metodoa": "Txartela"
+    },
+    {
+      "id": 6,
+      "data": "2026-11-06",
+      "langilea_id": 3,
+      "produktua_id": 5,
+      "kantitatea": 2,
+      "unitateko_prezioa": 1.20,
+      "guztira": 2.40,
+      "ordainketa_metodoa": "Eskudirua"
+    },
+    {
+      "id": 7,
+      "data": "2026-11-07",
+      "langilea_id": 1,
+      "produktua_id": 2,
+      "kantitatea": 2,
+      "unitateko_prezioa": 8.50,
+      "guztira": 17.00,
+      "ordainketa_metodoa": "Txartela"
+    }
+  ],
+  "produktuak": [
+    {
+      "id": 1,
+      "izena": "Kafea",
+      "kategoria": "Edariak",
+      "stocka": 45,
+      "gutxieneko_stocka": 15,
+      "erosketa_prezioa": 6.00,
+      "salmenta_prezioa": 2.50
+    },
+    {
+      "id": 2,
+      "izena": "Hanburgesa",
+      "kategoria": "Janariak",
+      "stocka": 8,
+      "gutxieneko_stocka": 10,
+      "erosketa_prezioa": 5.00,
+      "salmenta_prezioa": 8.50
+    },
+    {
+      "id": 3,
+      "izena": "Ura",
+      "kategoria": "Edariak",
+      "stocka": 60,
+      "gutxieneko_stocka": 20,
+      "erosketa_prezioa": 0.30,
+      "salmenta_prezioa": 1.50
+    },
+    {
+      "id": 4,
+      "izena": "Ogitartekoa",
+      "kategoria": "Janariak",
+      "stocka": 12,
+      "gutxieneko_stocka": 15,
+      "erosketa_prezioa": 1.80,
+      "salmenta_prezioa": 3.00
+    },
+    {
+      "id": 5,
+      "izena": "Zukua",
+      "kategoria": "Edariak",
+      "stocka": 0,
+      "gutxieneko_stocka": 10,
+      "erosketa_prezioa": 0.70,
+      "salmenta_prezioa": 1.20
+    }
+  ],
+  "fakturak": [
+    {
+      "id": 1,
+      "data": "2026-11-02",
+      "zenbatekoa": 250.00,
+      "egoera": "Ordainduta"
+    },
+    {
+      "id": 2,
+      "data": "2026-11-04",
+      "zenbatekoa": 180.00,
+      "egoera": "Ordaintzeke"
+    },
+    {
+      "id": 3,
+      "data": "2026-11-06",
+      "zenbatekoa": 320.00,
+      "egoera": "Ordainduta"
+    }
+  ],
+  "langileak": [
+    {
+      "id": 1,
+      "izena": "Ane",
+      "abizena": "García",
+      "rola": "Langilea"
+    },
+    {
+      "id": 2,
+      "izena": "Mikel",
+      "abizena": "Etxeberria",
+      "rola": "Langilea"
+    },
+    {
+      "id": 3,
+      "izena": "Nerea",
+      "abizena": "López",
+      "rola": "Langilea"
+    }
+  ],
+  "eskaerak": [
+    {
+      "id": 1,
+      "hornitzailea": "Euskal Elikagaiak",
+      "data": "2026-11-03",
+      "zenbatekoa": 450.00,
+      "egoera": "Osatuta"
+    },
+    {
+      "id": 2,
+      "hornitzailea": "Banaketa Ipar",
+      "data": "2026-11-06",
+      "zenbatekoa": 275.00,
+      "egoera": "Prozesuan"
+    }
+  ]
+}
